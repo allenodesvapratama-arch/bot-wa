@@ -1,0 +1,7 @@
+# PENGATURAN PANEL lenzzt bot
+# Isi setelah tanda =, simpan (Save), lalu klik Restart di panel.
+# Baris yang diawali # tidak dibaca.
+
+# Nomor WhatsApp untuk bot, awali 62. Hanya dipakai saat login pertama.
+# Boleh dikosongkan, nanti nomornya ditanya di console.
+nomor=
